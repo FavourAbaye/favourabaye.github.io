@@ -7,10 +7,8 @@
 /* =========================================================================
    MY LINKS — paste each link between the quotes, then save the file.
    Leave a line as '' until you have that link.
-   (While a link is empty: the LinkedIn / Calendly buttons and the Slack
-   screenshot show only when you preview on your own computer, and are hidden
-   on the live site. The Zendesk screenshot stays out of the Files folder
-   everywhere until you add its path.)
+   (While a link is empty, the LinkedIn / Calendly buttons show only when you
+   preview on your own computer, and are hidden on the live site.)
    ========================================================================= */
 var PORTFOLIO_LINKS = {
   // Help videos. Each one takes a YouTube, Vimeo, Google Drive or Canva
@@ -18,6 +16,8 @@ var PORTFOLIO_LINKS = {
   HELP_VIDEO_1: 'videos/reset-password.mp4',   // "How to reset your password"
   HELP_VIDEO_2: 'videos/update-payment.mp4',   // "How to update your payment method"
   HELP_VIDEO_3: 'videos/track-order.mp4',      // "How to track your order"
+  HELP_VIDEO_4: 'videos/from-ticket-to-fix.mp4',     // "From ticket to fix" (first card)
+  HELP_VIDEO_5: 'videos/not-syncing-4-checks.mp4',   // "Bloomly not syncing? Fix it in 4 checks" (second card)
 
   // Your LinkedIn profile, e.g. 'https://www.linkedin.com/in/your-name/'
   LINKEDIN: 'https://linkedin.com/in/favourabaye',
@@ -29,30 +29,24 @@ var PORTFOLIO_LINKS = {
   CREDLY_ZENDESK: 'https://www.credly.com/badges/8808d1dd-404f-4767-9fb0-f12f3d96e0e4/public_url',
 
   // Intercom "Fundamentals for Support Agents" credential (Fin Academy)
-  INTERCOM_CREDENTIAL: 'https://credentials.intercom.com/de9440bf-2504-4ee7-8bd8-8026bece8321#acc.0N57lABk',
-
-  // Screenshots: save the image in the images folder and type its path,
-  // e.g. 'images/zendesk.png' and 'images/slack.png'
-  ZENDESK_SCREENSHOT: '',   // the Zendesk card appears once this is filled in
-  SLACK_SCREENSHOT: 'images/slack-support.png',
-  INTERCOM_SCREENSHOT: 'images/intercom-billing.png'
+  INTERCOM_CREDENTIAL: 'https://credentials.intercom.com/de9440bf-2504-4ee7-8bd8-8026bece8321#acc.0N57lABk'
 };
 /* ========================================================================= */
 </script>
-<title>Favour Abaye, Customer Support &amp; Virtual Assistant</title>
-<meta name="description" content="Inbox, calendar, customer care and animated help videos for busy professionals and growing businesses.">
+<title>Favour Abaye, Customer &amp; Technical Support Specialist</title>
+<meta name="description" content="Customer and technical support for SaaS and AI startups: troubleshooting, clear bug reports and animated help videos.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Favour Abaye, Customer Support &amp; Virtual Assistant">
-<meta property="og:description" content="Inbox, calendar, customer care and animated help videos for busy professionals and growing businesses.">
+<meta property="og:title" content="Favour Abaye, Customer &amp; Technical Support Specialist">
+<meta property="og:description" content="Customer and technical support for SaaS and AI startups: troubleshooting, clear bug reports and animated help videos.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Favour Abaye, Customer Support &amp; Virtual Assistant">
-<meta name="twitter:description" content="Inbox, calendar, customer care and animated help videos for busy professionals and growing businesses.">
-<meta name="twitter:image" content="https://favourabaye.github.io/og-image.png?v=2">
-<meta name="twitter:image:alt" content="Favour Abaye, Customer Support &amp; Virtual Assistant: Your friendly neighbourhood problem-solver.">
+<meta name="twitter:title" content="Favour Abaye, Customer &amp; Technical Support Specialist">
+<meta name="twitter:description" content="Customer and technical support for SaaS and AI startups: troubleshooting, clear bug reports and animated help videos.">
+<meta name="twitter:image" content="https://favourabaye.github.io/og-image.png?v=3">
+<meta name="twitter:image:alt" content="Favour Abaye, Customer &amp; Technical Support Specialist: Your friendly neighbourhood problem-solver.">
 <meta property="og:url" content="https://favourabaye.github.io/">
 <link rel="canonical" href="https://favourabaye.github.io/">
-<meta property="og:image" content="https://favourabaye.github.io/og-image.png?v=2">
-<meta property="og:image:alt" content="Favour Abaye, Customer Support &amp; Virtual Assistant: Your friendly neighbourhood problem-solver.">
+<meta property="og:image" content="https://favourabaye.github.io/og-image.png?v=3">
+<meta property="og:image:alt" content="Favour Abaye, Customer &amp; Technical Support Specialist: Your friendly neighbourhood problem-solver.">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="theme-color" content="#0B1020">
@@ -190,6 +184,7 @@ section[id],article[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
 @keyframes hi-pop{0%{transform:scale(0)}65%{transform:scale(1.2)}100%{transform:scale(1)}}
 @keyframes hi-rise{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
 .hero-h1{position:relative;font-size:clamp(40px,6.2vw,78px);font-weight:700;line-height:1.04;letter-spacing:-.025em;max-width:13ch}
+@media (max-width:339px){.hero-h1{font-size:calc(12.5vw - 6px)}} /* narrowest phones: "neighbourhood" fits on one line */
 .roles{margin-top:24px;font:500 13px/1.7 var(--body);letter-spacing:.04em;text-transform:uppercase;color:var(--soft)}
 .roles span[aria-hidden]{color:#7D8BAE}
 .hero-cert{margin-top:16px}
@@ -352,6 +347,7 @@ section.block{padding:96px 0}
 .msg{padding:20px 18px 28px}
 .online{margin-left:0}
 }
+@media (max-width:359px){.folder svg{display:none}} /* narrowest phones: both folder tabs fit side by side */
 
 /* ===== Help videos ===== */
 .vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:20px;margin-top:40px}
@@ -376,7 +372,7 @@ section.block{padding:96px 0}
 .vbox-stage{position:relative;aspect-ratio:16/9;background:#000}
 .vbox-stage video,.vbox-stage iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;object-fit:contain;background:#000}
 html.vbox-open{overflow:hidden}
-@media (max-width:799px){.vbox-panel{width:100vw;border-radius:0;border-left:0;border-right:0}}
+@media (max-width:799px){.vbox-panel{width:100vw;border-radius:0;border-left:0;border-right:0}.vbox-title{white-space:normal}}
 @media (prefers-reduced-motion:no-preference){.vbox[open] .vbox-panel{animation:vbox-in .2s ease-out}}
 @keyframes vbox-in{from{opacity:0}}
 .vcard-body{padding:16px 18px 20px}
@@ -384,6 +380,7 @@ html.vbox-open{overflow:hidden}
 .vfile-icon{flex:none;width:32px;height:32px;border-radius:8px;background:var(--panel);border:1px solid var(--line);color:var(--soft);display:flex;align-items:center;justify-content:center}
 .vfile-name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .vcard h3{font-size:20px;margin:14px 0 12px}
+.vdesc{margin:-4px 0 14px;font-size:15px;line-height:1.55;color:var(--soft)}
 
 /* ===== About + Toolkit ===== */
 .duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start}
@@ -522,9 +519,9 @@ html.vbox-open{overflow:hidden}
 <p class="hi-text"><span class="hi-l1">Hi, I’m Favour</span><span class="sr-only">: </span><span class="hi-l2">1 new message for you</span></p>
 </div>
 <h1 class="hero-h1"><span class="h1-real">Your friendly neighbourhood problem-solver.</span></h1>
-<p class="roles hero-after" style="--d:0s">Customer Support <span aria-hidden="true">·</span> Virtual Assistance <span aria-hidden="true">·</span> Administrative Support <span aria-hidden="true">·</span> Animated Help Videos</p>
+<p class="roles hero-after" style="--d:0s">Customer &amp; Technical Support <span aria-hidden="true">·</span> Help Videos <span aria-hidden="true">·</span> Virtual Assistance</p>
 <div class="hero-cert hero-after" style="--d:.08s"><a class="cert-chip" href="#toolkit"><span aria-hidden="true">✓</span> Zendesk &amp; Intercom credentials</a></div>
-<p class="hero-p hero-after" style="--d:.16s">I help busy professionals and growing businesses keep customers happy, inboxes organised and calendars in check, so the little details never slip through the cracks.</p>
+<p class="hero-p hero-after" style="--d:.16s">I help SaaS and AI startups keep customers happy: troubleshooting product problems, turning bugs into clear reports, and making help videos that answer questions before they become tickets.</p>
 <div class="hero-btns hero-after" style="--d:.24s">
 <a class="btn btn-primary" href="#work">Open my inbox <svg aria-hidden="true" focusable="false" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
 <a class="btn btn-ghost" href="https://drive.google.com/file/d/1_KGltujOitxlDvp_hq4gJs-h2RK0Mqmw/preview" target="_blank" rel="noopener noreferrer">View my CV</a>
@@ -536,8 +533,8 @@ html.vbox-open{overflow:hidden}
 <div class="win-bar"><span class="dots" aria-hidden="true"><span class="dot d-red"></span><span class="dot d-amber"></span><span class="dot d-green"></span></span><span class="mono win-label">Today’s little list</span></div>
 <ul class="today-list">
 <li><span class="chk"><svg aria-hidden="true" focusable="false" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span>Inbox: sorted<span class="when">09:00</span></li>
-<li><span class="chk"><svg aria-hidden="true" focusable="false" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span>Meeting: confirmed<span class="when">10:30</span></li>
-<li><span class="chk"><svg aria-hidden="true" focusable="false" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span>Order tracker: updated<span class="when">13:15</span></li>
+<li><span class="chk"><svg aria-hidden="true" focusable="false" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span>Bug: reproduced<span class="when">11:45</span></li>
+<li><span class="chk"><svg aria-hidden="true" focusable="false" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span>Help video: shipped<span class="when">14:30</span></li>
 <li><span class="chk"><svg aria-hidden="true" focusable="false" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span>Follow-up: sent<span class="when">16:00</span></li>
 </ul>
 </div>
@@ -547,7 +544,7 @@ html.vbox-open{overflow:hidden}
 </section>
 
 <div class="strip" id="strip">
-<div class="strip-track" aria-hidden="true"><ul class="strip-group"><li>inbox, organised</li><li>calendar, in check</li><li>customers, looked after</li><li>details, not dropped</li></ul></div>
+<div class="strip-track" aria-hidden="true"><ul class="strip-group"><li>inbox, organised</li><li>calendar, in check</li><li>customers, looked after</li><li>details, not dropped</li><li>bugs, reproduced</li></ul></div>
 </div>
 
 <!-- ============ THE INBOX: work samples + screenshots ============ -->
@@ -571,8 +568,8 @@ html.vbox-open{overflow:hidden}
 
 <nav class="pane pane-folders" aria-label="Inbox folders">
 <ul class="folder-list">
-<li><button type="button" class="folder" data-folder-btn="work" aria-current="true"><svg aria-hidden="true" focusable="false" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18v12H3zM3 7l9 6 9-6"/></svg>Work samples <span class="count">6</span></button></li>
-<li><button type="button" class="folder" data-folder-btn="files"><svg aria-hidden="true" focusable="false" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4zM4 16l5-5 4 4 3-3 4 4M15 9.5a1 1 0 1 0 0-.01"/></svg>Files <span class="count" id="files-count">9</span></button></li>
+<li><button type="button" class="folder" data-folder-btn="work" aria-current="true"><svg aria-hidden="true" focusable="false" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18v12H3zM3 7l9 6 9-6"/></svg>Work samples <span class="count">8</span></button></li>
+<li><button type="button" class="folder" data-folder-btn="files"><svg aria-hidden="true" focusable="false" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4zM4 16l5-5 4 4 3-3 4 4M15 9.5a1 1 0 1 0 0-.01"/></svg>Files <span class="count" id="files-count">8</span></button></li>
 </ul>
 <p class="label mono otp-label">On this page</p>
 <ul class="otp">
@@ -585,37 +582,47 @@ html.vbox-open{overflow:hidden}
 
 <div class="pane pane-list">
 <div data-folder-list="work" class="is-active">
-<div class="list-head"><h3>Work samples</h3><p class="mono">6 messages · use ↑ ↓ to move, Enter to open</p></div>
+<div class="list-head"><h3>Work samples</h3><p class="mono">8 messages · use ↑ ↓ to move, Enter to open</p></div>
 <ul class="rows" aria-label="Work samples">
-<li><button type="button" class="row" data-open="m1" aria-controls="m1">
-<span class="row-top"><span class="row-from">to Michael</span><span class="row-meta mono"><span class="clip" title="Has an attachment"><svg aria-hidden="true" focusable="false" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11l-8.5 8.5a5 5 0 0 1-7-7L14 4a3.5 3.5 0 0 1 5 5l-8.5 8.5a2 2 0 0 1-3-3L15 7"/></svg><span class="sr-only">Has an attachment.</span></span>01</span></span>
-<span class="row-subject">Your order #48213: update and next steps</span>
-<span class="row-preview">Delayed Order · A customer’s order hasn’t arrived and they want an update.</span>
+<li><button type="button" class="row" data-open="m8" aria-controls="m8">
+<span class="row-top"><span class="row-from">to Jane</span><span class="row-meta mono"><span class="clip" title="Has an attachment"><svg aria-hidden="true" focusable="false" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11l-8.5 8.5a5 5 0 0 1-7-7L14 4a3.5 3.5 0 0 1 5 5l-8.5 8.5a2 2 0 0 1-3-3L15 7"/></svg><span class="sr-only">Has an attachment.</span></span>08</span></span>
+<span class="row-subject">Getting your phone and laptop back in sync</span>
+<span class="row-preview">Not Syncing · A customer’s phone and laptop show different habits for the same day.</span>
 </button></li>
-<li><button type="button" class="row" data-open="m2" aria-controls="m2">
-<span class="row-top"><span class="row-from">to Sarah</span><span class="row-meta mono"><span class="clip" title="Has an attachment"><svg aria-hidden="true" focusable="false" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11l-8.5 8.5a5 5 0 0 1-7-7L14 4a3.5 3.5 0 0 1 5 5l-8.5 8.5a2 2 0 0 1-3-3L15 7"/></svg><span class="sr-only">Has an attachment.</span></span>02</span></span>
-<span class="row-subject">Refund for your damaged lamp</span>
-<span class="row-preview">Damaged Item · A customer received a damaged item and asks about a refund.</span>
+<li><button type="button" class="row" data-open="m7" aria-controls="m7">
+<span class="row-top"><span class="row-from">to Chidi</span><span class="row-meta mono"><span class="clip" title="Has an attachment"><svg aria-hidden="true" focusable="false" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11l-8.5 8.5a5 5 0 0 1-7-7L14 4a3.5 3.5 0 0 1 5 5l-8.5 8.5a2 2 0 0 1-3-3L15 7"/></svg><span class="sr-only">Has an attachment.</span></span>07</span></span>
+<span class="row-subject">Bug: Streak resets to 0 after changing time zone</span>
+<span class="row-preview">Bug Report · Twelve customers lost their streaks, and engineering needs the full picture.</span>
 </button></li>
-<li><button type="button" class="row" data-open="m3" aria-controls="m3">
-<span class="row-top"><span class="row-from">to Ada</span><span class="row-meta mono">03</span></span>
-<span class="row-subject">Your black bag is on its way</span>
-<span class="row-preview">Wrong Colour · A customer ordered a black bag but received a brown one.</span>
-</button></li>
-<li><button type="button" class="row" data-open="m4" aria-controls="m4">
-<span class="row-top"><span class="row-from">to James</span><span class="row-meta mono"><span class="clip" title="Has an attachment"><svg aria-hidden="true" focusable="false" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11l-8.5 8.5a5 5 0 0 1-7-7L14 4a3.5 3.5 0 0 1 5 5l-8.5 8.5a2 2 0 0 1-3-3L15 7"/></svg><span class="sr-only">Has an attachment.</span></span>04</span></span>
-<span class="row-subject">Getting you back into your account</span>
-<span class="row-preview">Locked Account · A user of an app is locked out of their account.</span>
+<li><button type="button" class="row" data-open="m6" aria-controls="m6">
+<span class="row-top"><span class="row-from">to Client</span><span class="row-meta mono"><span class="clip" title="Has an attachment"><svg aria-hidden="true" focusable="false" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11l-8.5 8.5a5 5 0 0 1-7-7L14 4a3.5 3.5 0 0 1 5 5l-8.5 8.5a2 2 0 0 1-3-3L15 7"/></svg><span class="sr-only">Has an attachment.</span></span>06</span></span>
+<span class="row-subject">Weekly Task Progress Update</span>
+<span class="row-preview">Weekly Client Progress Update · A concise, structured update on the current task board, showing what is in progress, what is pending and what has been completed.</span>
 </button></li>
 <li><button type="button" class="row" data-open="m5" aria-controls="m5">
 <span class="row-top"><span class="row-from">to Client</span><span class="row-meta mono"><span class="clip" title="Has an attachment"><svg aria-hidden="true" focusable="false" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11l-8.5 8.5a5 5 0 0 1-7-7L14 4a3.5 3.5 0 0 1 5 5l-8.5 8.5a2 2 0 0 1-3-3L15 7"/></svg><span class="sr-only">Has an attachment.</span></span>05</span></span>
 <span class="row-subject">Administrative Support &amp; Task Management</span>
 <span class="row-preview">Administrative Support &amp; Task Management · A client asks me to confirm a supplier meeting, organise pending tasks, and keep track of follow-up actions.</span>
 </button></li>
-<li><button type="button" class="row" data-open="m6" aria-controls="m6">
-<span class="row-top"><span class="row-from">to Client</span><span class="row-meta mono"><span class="clip" title="Has an attachment"><svg aria-hidden="true" focusable="false" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11l-8.5 8.5a5 5 0 0 1-7-7L14 4a3.5 3.5 0 0 1 5 5l-8.5 8.5a2 2 0 0 1-3-3L15 7"/></svg><span class="sr-only">Has an attachment.</span></span>06</span></span>
-<span class="row-subject">Weekly Task Progress Update</span>
-<span class="row-preview">Weekly Client Progress Update · A concise, structured update on the current task board, showing what is in progress, what is pending and what has been completed.</span>
+<li><button type="button" class="row" data-open="m4" aria-controls="m4">
+<span class="row-top"><span class="row-from">to James</span><span class="row-meta mono"><span class="clip" title="Has an attachment"><svg aria-hidden="true" focusable="false" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11l-8.5 8.5a5 5 0 0 1-7-7L14 4a3.5 3.5 0 0 1 5 5l-8.5 8.5a2 2 0 0 1-3-3L15 7"/></svg><span class="sr-only">Has an attachment.</span></span>04</span></span>
+<span class="row-subject">Getting you back into your account</span>
+<span class="row-preview">Locked Account · A user of an app is locked out of their account.</span>
+</button></li>
+<li><button type="button" class="row" data-open="m3" aria-controls="m3">
+<span class="row-top"><span class="row-from">to Ada</span><span class="row-meta mono">03</span></span>
+<span class="row-subject">Your black bag is on its way</span>
+<span class="row-preview">Wrong Colour · A customer ordered a black bag but received a brown one.</span>
+</button></li>
+<li><button type="button" class="row" data-open="m2" aria-controls="m2">
+<span class="row-top"><span class="row-from">to Sarah</span><span class="row-meta mono"><span class="clip" title="Has an attachment"><svg aria-hidden="true" focusable="false" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11l-8.5 8.5a5 5 0 0 1-7-7L14 4a3.5 3.5 0 0 1 5 5l-8.5 8.5a2 2 0 0 1-3-3L15 7"/></svg><span class="sr-only">Has an attachment.</span></span>02</span></span>
+<span class="row-subject">Refund for your damaged lamp</span>
+<span class="row-preview">Damaged Item · A customer received a damaged item and asks about a refund.</span>
+</button></li>
+<li><button type="button" class="row" data-open="m1" aria-controls="m1">
+<span class="row-top"><span class="row-from">to Michael</span><span class="row-meta mono"><span class="clip" title="Has an attachment"><svg aria-hidden="true" focusable="false" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11l-8.5 8.5a5 5 0 0 1-7-7L14 4a3.5 3.5 0 0 1 5 5l-8.5 8.5a2 2 0 0 1-3-3L15 7"/></svg><span class="sr-only">Has an attachment.</span></span>01</span></span>
+<span class="row-subject">Your order #48213: update and next steps</span>
+<span class="row-preview">Delayed Order · A customer’s order hasn’t arrived and they want an update.</span>
 </button></li>
 </ul>
 </div>
@@ -645,10 +652,6 @@ html.vbox-open{overflow:hidden}
 <li data-file-row="f-hubspot"><button type="button" class="row row-file" data-open="f-hubspot" aria-controls="f-hubspot">
 <span class="row-icon" aria-hidden="true"><svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4zM4 16l5-5 4 4 3-3 4 4M15 9.5a1 1 0 1 0 0-.01"/></svg></span>
 <span class="row-text"><span class="row-from mono">HubSpot CRM</span><span class="row-subject">Customer Records &amp; Ticket Management</span></span>
-</button></li>
-<li data-file-row="f-zendesk"><button type="button" class="row row-file" data-open="f-zendesk" aria-controls="f-zendesk">
-<span class="row-icon" aria-hidden="true"><svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4zM4 16l5-5 4 4 3-3 4 4M15 9.5a1 1 0 1 0 0-.01"/></svg></span>
-<span class="row-text"><span class="row-from mono">Zendesk · Intercom</span><span class="row-subject">Support Inbox &amp; Ticket Triage</span></span>
 </button></li>
 <li data-file-row="f-slack"><button type="button" class="row row-file" data-open="f-slack" aria-controls="f-slack">
 <span class="row-icon" aria-hidden="true"><svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4zM4 16l5-5 4 4 3-3 4 4M15 9.5a1 1 0 1 0 0-.01"/></svg></span>
@@ -721,7 +724,7 @@ html.vbox-open{overflow:hidden}
 <div class="msg-body">
 <p>Hi James,</p>
 <p>Sorry you’re locked out. This usually happens after 5 failed password attempts, and the lock clears automatically after 30 minutes. To get in now, use “Forgot password” on the login page. The reset link arrives within a minute (check spam too).</p>
-<p>I’ve also recorded a 30-second video showing the steps: [video link]. If you’re still stuck, reply here and I’ll reset it for you directly.</p>
+<p>I’ve attached a short video that walks through the steps. If you’re still stuck, reply here and I’ll reset it for you directly.</p>
 <p class="sign">Best,<br><strong>Favour</strong></p>
 </div>
 <p class="label mono">Skills demonstrated</p>
@@ -775,6 +778,56 @@ html.vbox-open{overflow:hidden}
 <p class="label mono">Skills demonstrated</p>
 <ul class="skills" aria-label="Skills demonstrated"><li class="skill"><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Task and project management</li><li class="skill"><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Progress reporting</li><li class="skill"><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Deadline management</li><li class="skill"><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Administrative support</li><li class="skill"><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Customer records management</li><li class="skill"><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Professional communication</li></ul>
 <div class="attachments"><p class="label mono">1 attachment</p><button type="button" class="attach" data-attach="f-schedule"><svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11l-8.5 8.5a5 5 0 0 1-7-7L14 4a3.5 3.5 0 0 1 5 5l-8.5 8.5a2 2 0 0 1-3-3L15 7"/></svg><span class="attach-text"><span class="attach-name">Weekly Client Schedule</span><span class="attach-meta mono">Word document · screenshot</span></span><span class="attach-go mono" aria-hidden="true">Open ›</span></button></div>
+</article>
+<article id="m7" class="msg" data-folder="work" data-title="Bug Report" tabindex="-1" aria-labelledby="m7-h">
+<p class="msg-kicker mono">07 · Bug Report · Sample escalation</p>
+<ul class="pills" aria-label="Category"><li class="pill pill-violet">Technical Support · Bug Report</li></ul>
+<h3 id="m7-h" class="msg-subject">Bug: Streak resets to 0 after changing time zone</h3>
+<div class="msg-from"><span class="avatar" aria-hidden="true">FA</span><span>Favour Abaye <span class="soft">· to Chidi · fictional sample</span></span></div>
+<div class="scenario"><p class="label mono">Scenario</p><p>Twelve customers report their habit streaks resetting to zero. I’ve reproduced the bug and I’m escalating it to engineering.</p></div>
+<div class="msg-body">
+<p>Hi Chidi,</p>
+<p>I’ve reproduced a bug that’s affecting 12 customers this week, so I’m passing it to you with everything you need.</p>
+<p class="label mono">Steps to reproduce</p>
+<ol class="steps">
+<li><span class="step-n mono" aria-hidden="true">01</span><span>Complete a habit today.</span></li>
+<li><span class="step-n mono" aria-hidden="true">02</span><span>Change the device time zone, for example from Lagos to London.</span></li>
+<li><span class="step-n mono" aria-hidden="true">03</span><span>Reopen Bloomly.</span></li>
+</ol>
+<p class="tight"><strong>Expected:</strong> the streak stays at 42.</p>
+<p><strong>Actual:</strong> the streak resets to 0, every time, on iPhone and Android.</p>
+<p class="tight"><strong>Environment:</strong> iPhone 15, iOS 18, Bloomly 3.4.0 (also seen on Android)</p>
+<p class="tight"><strong>Impact:</strong> 12 customers this week, all after a time zone change. Priority: High.</p>
+<p>The customer’s screenshot and my screen recording (0:24) are on the issue, and all 12 tickets are linked to it.</p>
+<p>I’ve updated the customer and promised to let her know as soon as it’s fixed. Happy to test the fix before it ships.</p>
+<p class="sign">Thanks,<br><strong>Favour</strong></p>
+</div>
+<p class="label mono">Skills demonstrated</p>
+<ul class="skills" aria-label="Skills demonstrated"><li class="skill"><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Reproducing issues</li><li class="skill"><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Clear bug reports</li><li class="skill"><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Impact assessment</li><li class="skill"><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Escalation to engineering</li></ul>
+<div class="attachments"><p class="label mono">1 attachment</p><a class="attach" href="#video-4" data-attach-video="video-4"><svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4zM4 9h16M4 15h16M9 4v16M15 4v16"/></svg><span class="attach-text"><span class="attach-name mono">from-ticket-to-fix.mp4</span><span class="attach-meta mono">Help video · From ticket to fix</span></span><span class="attach-go mono" aria-hidden="true">Play ›</span></a></div>
+</article>
+<article id="m8" class="msg" data-folder="work" data-title="Not Syncing" tabindex="-1" aria-labelledby="m8-h">
+<p class="msg-kicker mono">08 · Not Syncing · Sample response</p>
+<ul class="pills" aria-label="Category"><li class="pill pill-violet">Technical Support · Troubleshooting</li></ul>
+<h3 id="m8-h" class="msg-subject">Getting your phone and laptop back in sync</h3>
+<div class="msg-from"><span class="avatar" aria-hidden="true">FA</span><span>Favour Abaye <span class="soft">· to Jane · fictional sample</span></span></div>
+<div class="scenario"><p class="label mono">Scenario</p><p>A customer’s phone and laptop show different habits for the same day.</p></div>
+<div class="msg-body">
+<p>Hi Jane,</p>
+<p>I’m sorry your phone and laptop are showing different days. Let’s get them back in sync. These four checks, in order, fix most sync problems:</p>
+<ol class="steps">
+<li><span class="step-n mono" aria-hidden="true">01</span><span><strong>Same account:</strong> make sure you’re signed in with the same email on both. If you used Sign in with Apple or Google on one and your email on the other, that can create two separate accounts.</span></li>
+<li><span class="step-n mono" aria-hidden="true">02</span><span><strong>Up to date:</strong> update Bloomly on your phone, and refresh the page on your laptop.</span></li>
+<li><span class="step-n mono" aria-hidden="true">03</span><span><strong>Connected:</strong> on your iPhone, go to Settings › Mobile Data and check Bloomly is switched on, then check Settings › General › Background App Refresh. Low Power Mode pauses background refresh too.</span></li>
+<li><span class="step-n mono" aria-hidden="true">04</span><span><strong>Sync now:</strong> in Bloomly, go to Settings › Sync and tap Sync now.</span></li>
+</ol>
+<p>One important thing: please don’t sign out or delete the app while changes are waiting to sync, as you could lose them.</p>
+<p>If it’s still not syncing, reply with your device and iOS version, your Bloomly version and a screenshot of the Sync screen, and I’ll take it from there.</p>
+<p class="sign">Best,<br><strong>Favour</strong></p>
+</div>
+<p class="label mono">Skills demonstrated</p>
+<ul class="skills" aria-label="Skills demonstrated"><li class="skill"><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Step-by-step troubleshooting</li><li class="skill"><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Clear instructions</li><li class="skill"><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Protecting customer data</li><li class="skill"><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Clear escalation path</li></ul>
+<div class="attachments"><p class="label mono">1 attachment</p><a class="attach" href="#video-5" data-attach-video="video-5"><svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4zM4 9h16M4 15h16M9 4v16M15 4v16"/></svg><span class="attach-text"><span class="attach-name mono">not-syncing-4-checks.mp4</span><span class="attach-meta mono">Help video · Bloomly not syncing? Fix it in 4 checks</span></span><span class="attach-go mono" aria-hidden="true">Play ›</span></a></div>
 </article>
 <article id="f-trello" class="msg msg-file" data-folder="files" tabindex="-1" aria-labelledby="f-trello-h">
 <p class="msg-kicker mono">Files · Trello</p>
@@ -836,16 +889,6 @@ html.vbox-open{overflow:hidden}
 <img src="images/hubspot-ticket.png" alt="HubSpot ticket for a damaged product refund request showing the support pipeline, ticket status, a follow-up task, a handover note and the activity history" width="1366" height="768" loading="lazy" decoding="async">
 </figure>
 </article>
-<article id="f-zendesk" class="msg msg-file" data-folder="files" tabindex="-1" aria-labelledby="f-zendesk-h">
-<p class="msg-kicker mono">Files · Zendesk · Intercom</p>
-<h3 id="f-zendesk-h" class="msg-subject">Support Inbox &amp; Ticket Triage</h3>
-<p class="caption">Zendesk: tagged tickets, internal notes and a macro reply</p>
-<ul class="skills" aria-label="Tags"><li class="skill"><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Tagged tickets</li><li class="skill"><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Internal notes</li></ul>
-<figure class="shot">
-<div class="shot-bar" aria-hidden="true"><span class="dots"><span class="dot d-red"></span><span class="dot d-amber"></span><span class="dot d-green"></span></span><span class="mono">Support inbox · Tickets</span></div>
-<div data-shot="ZENDESK_SCREENSHOT" data-shot-required data-alt="Zendesk: tagged tickets, internal notes and a macro reply" class="shot-empty">screenshot coming soon</div>
-</figure>
-</article>
 <article id="f-slack" class="msg msg-file" data-folder="files" tabindex="-1" aria-labelledby="f-slack-h">
 <p class="msg-kicker mono">Files · Slack</p>
 <h3 id="f-slack-h" class="msg-subject">Team Communication &amp; Support Coordination</h3>
@@ -853,7 +896,7 @@ html.vbox-open{overflow:hidden}
 <ul class="skills" aria-label="Tags"><li class="skill"><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Support channel</li><li class="skill"><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Threaded updates</li><li class="skill"><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Message search</li><li class="skill"><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Resolution follow-up</li></ul>
 <figure class="shot">
 <div class="shot-bar" aria-hidden="true"><span class="dots"><span class="dot d-red"></span><span class="dot d-amber"></span><span class="dot d-green"></span></span><span class="mono">Slack · #customer-support</span></div>
-<div data-shot="SLACK_SCREENSHOT" data-alt="Slack #customer-support channel showing a password reset issue from first report to resolution" class="shot-empty">screenshot coming soon</div>
+<img src="images/slack-support.png" alt="Slack #customer-support channel showing a password reset issue from first report to resolution" width="1312" height="664" loading="lazy" decoding="async">
 </figure>
 </article>
 <article id="f-intercom" class="msg msg-file" data-folder="files" tabindex="-1" aria-labelledby="f-intercom-h">
@@ -863,7 +906,7 @@ html.vbox-open{overflow:hidden}
 <ul class="skills" aria-label="Tags"><li class="skill"><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Intercom</li><li class="skill"><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Customer messaging</li><li class="skill"><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Internal notes</li><li class="skill"><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Conversation tags</li><li class="skill"><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Snoozing</li><li class="skill"><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Follow-up</li><li class="skill"><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Conversation closure</li></ul>
 <figure class="shot">
 <div class="shot-bar" aria-hidden="true"><span class="dots"><span class="dot d-red"></span><span class="dot d-amber"></span><span class="dot d-green"></span></span><span class="mono">Intercom · Inbox · Paid plan still showing Free</span></div>
-<div data-shot="INTERCOM_SCREENSHOT" data-alt="Intercom inbox showing a billing conversation with internal notes and a billing tag" class="shot-empty">screenshot coming soon</div>
+<img src="images/intercom-billing.png" alt="Intercom inbox showing a billing conversation with internal notes and a billing tag" width="1309" height="668" loading="lazy" decoding="async">
 </figure>
 </article>
 </div>
@@ -878,12 +921,37 @@ html.vbox-open{overflow:hidden}
 <!-- ============ HELP VIDEOS ============ -->
 <section id="videos" class="block" style="padding-top:0">
 <div class="wrap">
-<p class="kicker"><svg aria-hidden="true" focusable="false" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11l-8.5 8.5a5 5 0 0 1-7-7L14 4a3.5 3.5 0 0 1 5 5l-8.5 8.5a2 2 0 0 1-3-3L15 7"/></svg> 3 attachments · Animated help videos</p>
+<p class="kicker"><svg aria-hidden="true" focusable="false" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11l-8.5 8.5a5 5 0 0 1-7-7L14 4a3.5 3.5 0 0 1 5 5l-8.5 8.5a2 2 0 0 1-3-3L15 7"/></svg> 5 attachments · Animated help videos</p>
 <h2 class="section-h">Help videos that explain things simply.</h2>
-<p class="section-p">Short animated videos that answer common questions, so customers and teams get help faster and fewer emails come in.</p>
+<p class="section-p">Short animated videos that answer common questions and walk through real troubleshooting, so customers get unstuck faster and fewer tickets come in. The brands are fictional. The troubleshooting is real.</p>
 <div class="vgrid">
 <!-- ===== To add another video: copy one <article class="vcard"> below, change its title and length,
-     give data-video a new name (e.g. HELP_VIDEO_4) and add that name to PORTFOLIO_LINKS at the top. ===== -->
+     give data-video a new name (e.g. HELP_VIDEO_6) and add that name to PORTFOLIO_LINKS at the top.
+     Optional: a poster="images/....jpg" on its <video class="vposter"> shows that picture on the card. ===== -->
+<article id="video-4" class="vcard" tabindex="-1" aria-labelledby="video-4-h">
+<div class="video-frame" data-video="HELP_VIDEO_4" data-kind="file" data-src="videos/from-ticket-to-fix.mp4" data-title="From ticket to fix">
+<video class="vposter" muted playsinline preload="none" tabindex="-1" aria-hidden="true" poster="images/from-ticket-to-fix-poster.jpg"></video>
+<a class="vplay" href="videos/from-ticket-to-fix.mp4" aria-label="Play “From ticket to fix” in a larger player"><span class="vplay-icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg></span></a>
+</div>
+<div class="vcard-body">
+<div class="vfile"><span class="vfile-icon" aria-hidden="true"><svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4zM4 9h16M4 15h16M9 4v16M15 4v16"/></svg></span><span class="mono vfile-name" data-file-name="HELP_VIDEO_4">from-ticket-to-fix.mp4</span></div>
+<h3 id="video-4-h">From ticket to fix</h3>
+<p class="vdesc">How one customer’s bug report becomes a shipped fix: listen, reproduce, report, follow up.</p>
+<ul class="pills" aria-label="Details"><li class="pill pill-violet">Technical support</li><li class="pill pill-line">1 minute 29 seconds</li></ul>
+</div>
+</article>
+<article id="video-5" class="vcard" tabindex="-1" aria-labelledby="video-5-h">
+<div class="video-frame" data-video="HELP_VIDEO_5" data-kind="file" data-src="videos/not-syncing-4-checks.mp4" data-title="Bloomly not syncing? Fix it in 4 checks">
+<video class="vposter" muted playsinline preload="none" tabindex="-1" aria-hidden="true" poster="images/not-syncing-4-checks-poster.jpg"></video>
+<a class="vplay" href="videos/not-syncing-4-checks.mp4" aria-label="Play “Bloomly not syncing? Fix it in 4 checks” in a larger player"><span class="vplay-icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg></span></a>
+</div>
+<div class="vcard-body">
+<div class="vfile"><span class="vfile-icon" aria-hidden="true"><svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4zM4 9h16M4 15h16M9 4v16M15 4v16"/></svg></span><span class="mono vfile-name" data-file-name="HELP_VIDEO_5">not-syncing-4-checks.mp4</span></div>
+<h3 id="video-5-h">Bloomly not syncing? Fix it in 4 checks</h3>
+<p class="vdesc">Four checks, in order, that solve most sync problems before anyone needs to open a ticket.</p>
+<ul class="pills" aria-label="Details"><li class="pill pill-violet">Technical support</li><li class="pill pill-line">1 minute 16 seconds</li></ul>
+</div>
+</article>
 <article id="video-1" class="vcard" tabindex="-1" aria-labelledby="video-1-h">
 <div class="video-frame" data-video="HELP_VIDEO_1" data-kind="file" data-src="videos/reset-password.mp4" data-title="How to reset your password">
 <video class="vposter" muted playsinline preload="none" tabindex="-1" aria-hidden="true" data-src="videos/reset-password.mp4#t=0.1"></video>
@@ -892,7 +960,7 @@ html.vbox-open{overflow:hidden}
 <div class="vcard-body">
 <div class="vfile"><span class="vfile-icon" aria-hidden="true"><svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4zM4 9h16M4 15h16M9 4v16M15 4v16"/></svg></span><span class="mono vfile-name" data-file-name="HELP_VIDEO_1">reset-password.mp4</span></div>
 <h3 id="video-1-h">How to reset your password</h3>
-<ul class="pills" aria-label="Details"><li class="pill pill-violet">Animated</li><li class="pill pill-line">42 seconds</li></ul>
+<ul class="pills" aria-label="Details"><li class="pill pill-violet">How-to guide</li><li class="pill pill-violet">Animated</li><li class="pill pill-line">42 seconds</li></ul>
 </div>
 </article>
 <article id="video-2" class="vcard" tabindex="-1" aria-labelledby="video-2-h">
@@ -903,7 +971,7 @@ html.vbox-open{overflow:hidden}
 <div class="vcard-body">
 <div class="vfile"><span class="vfile-icon" aria-hidden="true"><svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4zM4 9h16M4 15h16M9 4v16M15 4v16"/></svg></span><span class="mono vfile-name" data-file-name="HELP_VIDEO_2">update-payment.mp4</span></div>
 <h3 id="video-2-h">How to update your payment method</h3>
-<ul class="pills" aria-label="Details"><li class="pill pill-violet">Animated</li><li class="pill pill-line">42 seconds</li></ul>
+<ul class="pills" aria-label="Details"><li class="pill pill-violet">How-to guide</li><li class="pill pill-violet">Animated</li><li class="pill pill-line">42 seconds</li></ul>
 </div>
 </article>
 <article id="video-3" class="vcard" tabindex="-1" aria-labelledby="video-3-h">
@@ -914,7 +982,7 @@ html.vbox-open{overflow:hidden}
 <div class="vcard-body">
 <div class="vfile"><span class="vfile-icon" aria-hidden="true"><svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4zM4 9h16M4 15h16M9 4v16M15 4v16"/></svg></span><span class="mono vfile-name" data-file-name="HELP_VIDEO_3">track-order.mp4</span></div>
 <h3 id="video-3-h">How to track your order</h3>
-<ul class="pills" aria-label="Details"><li class="pill pill-violet">Animated</li><li class="pill pill-line">42 seconds</li></ul>
+<ul class="pills" aria-label="Details"><li class="pill pill-violet">How-to guide</li><li class="pill pill-violet">Animated</li><li class="pill pill-line">42 seconds</li></ul>
 </div>
 </article>
 </div>
@@ -930,16 +998,17 @@ html.vbox-open{overflow:hidden}
 <div class="card-in">
 <p class="kicker">A little about me</p>
 <h2 id="about-h">A little about the person behind the tabs.</h2>
-<p class="about-p lead">I keep things running smoothly for the people and businesses I work with: replying to customers, organising inboxes, managing calendars, keeping records tidy and following up so nothing gets forgotten. I also create short animated videos that explain products and processes clearly.</p>
+<p class="about-p lead">I keep things running smoothly for the people and businesses I work with: replying to customers, troubleshooting problems, keeping records tidy and following up so nothing gets forgotten. I also create short animated videos that explain products and processes clearly.</p>
 <p class="about-p">My customer service experience started in my church’s bookshop sales unit, where I handled customer questions, kept sales records (first on paper, then digitally) and reconciled daily sales and cash with the manager. It taught me that great service comes down to clear answers, accurate records and quick follow-through, and that’s how I work today.</p>
+<p class="about-p">Lately I’ve been focusing on technical support. When I find friction in a product, I test the cause and turn it into help people can follow. Recently I tested a support platform’s Slack integration end to end, found the two setup steps new users miss, and made a help video that walks through them. I’m also comfortable working alongside AI agents like Fin: reviewing AI suggestions, taking over the conversations AI can’t solve, and creating help content AI agents can learn from.</p>
 <h3 class="subhead">Quick facts</h3>
 <dl class="facts" style="margin-top:0">
 <div class="fact"><dt class="mono"><svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16l-1 13H5zM9 7a3 3 0 0 1 6 0"/></svg><span>Experience</span></dt><dd>Customer service, sales records and cash reconciliation (church bookshop sales unit, Nigeria)</dd></div>
 <div class="fact"><dt class="mono"><svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5zM6 11v5c3 2 9 2 12 0v-5"/></svg><span>Education</span></dt><dd>BSc Business Administration (in progress), University of the People</dd></div>
-<div class="fact"><dt class="mono"><svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM8 12l3 3 5-6"/></svg><span>Good at</span></dt><dd>Clear communication, tidy records, keeping track of tasks, animated explainers</dd></div>
+<div class="fact"><dt class="mono"><svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM8 12l3 3 5-6"/></svg><span>Good at</span></dt><dd>Clear communication, troubleshooting, tidy records, keeping track of tasks, animated explainers</dd></div>
 <div class="fact"><dt class="mono"><svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7v5l3 2"/></svg><span>Time zone</span></dt><dd>WAT (UTC+1) · Flexible hours for clients in the US, Canada, UK, Europe and the UAE</dd></div>
-<div class="fact"><dt class="mono"><svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18v12H3zM8 8V5h8v3M3 13h18"/></svg><span>Open to</span></dt><dd>Remote customer support, virtual assistant and executive assistant roles</dd></div>
-<div class="fact"><dt class="mono"><svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg><span>Fun fact</span></dt><dd>I genuinely enjoy a tidy spreadsheet.</dd></div>
+<div class="fact"><dt class="mono"><svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18v12H3zM8 8V5h8v3M3 13h18"/></svg><span>Open to</span></dt><dd>Remote customer and technical support roles at SaaS and AI startups, plus help content and virtual assistance</dd></div>
+<div class="fact"><dt class="mono"><svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg><span>Fun fact</span></dt><dd>I genuinely enjoy a tidy spreadsheet, and a bug I can reproduce on the first try.</dd></div>
 </dl>
 </div>
 </section>
@@ -1031,6 +1100,27 @@ html.vbox-open{overflow:hidden}
 </ul>
 </div>
 <div class="group">
+<h3>Technical Support</h3>
+<p>From “it’s broken” to fixed, step by step</p>
+<ul class="ints">
+<li class="int"><span class="int-name">Troubleshooting step by step</span><span class="conn mono"><span class="conn-dot" aria-hidden="true"></span>connected</span></li>
+<li class="int"><span class="int-name">Reproducing issues</span><span class="conn mono"><span class="conn-dot" aria-hidden="true"></span>connected</span></li>
+<li class="int"><span class="int-name">Bug reports</span><span class="conn mono"><span class="conn-dot" aria-hidden="true"></span>connected</span></li>
+<li class="int"><span class="int-name">Escalating to engineering</span><span class="conn mono"><span class="conn-dot" aria-hidden="true"></span>connected</span></li>
+<li class="int"><span class="int-name">Testing integrations</span><span class="conn mono"><span class="conn-dot" aria-hidden="true"></span>connected</span></li>
+</ul>
+</div>
+<div class="group">
+<h3>AI in Support</h3>
+<p>AI takes the first reply. I take it from there.</p>
+<ul class="ints">
+<li class="int"><span class="int-name">Working alongside AI agents (Fin)</span><span class="conn mono"><span class="conn-dot" aria-hidden="true"></span>connected</span></li>
+<li class="int"><span class="int-name">Reviewing AI suggestions</span><span class="conn mono"><span class="conn-dot" aria-hidden="true"></span>connected</span></li>
+<li class="int"><span class="int-name">Taking over from AI</span><span class="conn mono"><span class="conn-dot" aria-hidden="true"></span>connected</span></li>
+<li class="int"><span class="int-name">Help content AI agents learn from</span><span class="conn mono"><span class="conn-dot" aria-hidden="true"></span>connected</span></li>
+</ul>
+</div>
+<div class="group">
 <h3>Administrative &amp; Task Management</h3>
 <p>Schedules, tasks and deadlines in order</p>
 <ul class="ints">
@@ -1060,7 +1150,7 @@ html.vbox-open{overflow:hidden}
 <li class="int"><span class="int-name">Animated explainer videos</span><span class="conn mono"><span class="conn-dot" aria-hidden="true"></span>connected</span></li>
 <li class="int"><span class="int-name">Help and how-to videos</span><span class="conn mono"><span class="conn-dot" aria-hidden="true"></span>connected</span></li>
 <li class="int"><span class="int-name">Canva</span><span class="conn mono"><span class="conn-dot" aria-hidden="true"></span>connected</span></li>
-<li class="int"><span class="int-name">AI-assisted animation</span><span class="conn mono"><span class="conn-dot" aria-hidden="true"></span>connected</span></li>
+<li class="int"><span class="int-name">AI-assisted animation (Hyperframes)</span><span class="conn mono"><span class="conn-dot" aria-hidden="true"></span>connected</span></li>
 </ul>
 </div>
 </div>
@@ -1077,8 +1167,8 @@ html.vbox-open{overflow:hidden}
 <div class="compose-grid">
 <div class="compose-intro">
 <p class="kicker">Let’s connect</p>
-<h2>Got a busy inbox? Let’s make it a little less chaotic.</h2>
-<p>Whether you’re a busy professional, a small business or a growing team, I can help with customer support, admin and the everyday details. Send a message and I’ll reply within 24 hours.</p>
+<h2>Got a busy support inbox? Let’s make it a little less chaotic.</h2>
+<p>Whether you’re a fast-growing startup or a small team, I can help with customer and technical support, help content and the everyday details. Send a message and I’ll reply within 24 hours.</p>
 <div class="compose-btns">
 <a class="btn btn-primary" href="https://drive.google.com/file/d/1_KGltujOitxlDvp_hq4gJs-h2RK0Mqmw/preview" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" focusable="false" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6v18h12V7zM14 3v4h4"/></svg>View my CV</a>
 <a class="btn btn-ghost" data-link="LINKEDIN" href="https://linkedin.com/in/favourabaye" target="_blank" rel="noopener" aria-label="Favour Abaye on LinkedIn"><svg aria-hidden="true" focusable="false" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3zM8 10.5V17M8 7.5v.01M12 17v-6.5M12 13.5a2.5 2.5 0 0 1 5 0V17"/></svg>LinkedIn</a>
@@ -1200,12 +1290,12 @@ var CONTACT_CONFIG = {
 </script>
 
 <script>
-/* ============ LINKS — fills in the help videos, LinkedIn, Calendly and screenshots
+/* ============ LINKS — fills in the help videos, Credly, LinkedIn and Calendly
    from PORTFOLIO_LINKS (edit those at the top of the file, not here) ============ */
 (function () {
   var L = window.PORTFOLIO_LINKS || {};
   var local = location.protocol === 'file:' || /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
-  // A data-link / data-shot / data-video value is either a name from PORTFOLIO_LINKS or a link typed in directly.
+  // A data-link / data-video value is either a name from PORTFOLIO_LINKS or a link typed in directly.
   function val(k) {
     k = k || '';
     if (Object.prototype.hasOwnProperty.call(L, k)) return String(L[k] || '').trim();
@@ -1221,25 +1311,6 @@ var CONTACT_CONFIG = {
     btns[i].classList.add('link-missing');
     btns[i].title = 'Add this link in PORTFOLIO_LINKS at the top of index.html';
     btns[i].addEventListener('click', function (e) { e.preventDefault(); });
-  }
-
-  // Screenshots that come from the settings block (Slack, Zendesk). Without a path they leave the Files folder.
-  var shots = document.querySelectorAll('[data-shot]');
-  for (var j = 0; j < shots.length; j++) {
-    var src = val(shots[j].getAttribute('data-shot'));
-    var art = shots[j].closest ? shots[j].closest('article') : null;
-    if (src) {
-      var img = document.createElement('img');
-      img.loading = 'lazy';      // set before src, or the browser starts downloading straight away
-      img.decoding = 'async';
-      img.alt = shots[j].getAttribute('data-alt') || '';
-      img.src = src;
-      shots[j].parentNode.replaceChild(img, shots[j]);
-    } else if (art && (!local || shots[j].hasAttribute('data-shot-required'))) {
-      art.setAttribute('data-gone', '');
-      var row = document.querySelector('[data-file-row="' + art.id + '"]');
-      if (row) row.setAttribute('data-gone', '');
-    }
   }
 
   // Help videos: YouTube, Vimeo, Google Drive and Canva links and video files all play in the pop-up player.
@@ -1281,9 +1352,10 @@ var CONTACT_CONFIG = {
 </script>
 
 <script>
-/* ============ POSTERS — each help-video card shows its first frame, loaded only when the card is near the screen ============ */
+/* ============ POSTERS — each help-video card shows its first frame, loaded only when the card is near the screen.
+   Cards with their own poster image (poster="images/...") keep that picture instead. ============ */
 (function () {
-  var vids = [].slice.call(document.querySelectorAll('.vposter[data-src]'));
+  var vids = [].slice.call(document.querySelectorAll('.vposter[data-src]:not([poster])'));
   function load(v) { if (v.getAttribute('src')) return; v.preload = 'metadata'; v.src = v.getAttribute('data-src'); }
   if (!('IntersectionObserver' in window)) { vids.forEach(load); return; }
   var io = new IntersectionObserver(function (entries) {
@@ -1304,7 +1376,7 @@ var CONTACT_CONFIG = {
   var path = document.getElementById('path-folder');
   var phone = window.matchMedia ? window.matchMedia('(max-width: 799px)') : { matches: false };
   var names = { work: 'Work samples', files: 'Files' };
-  var folder = 'work', selected = { work: 'm1', files: null };
+  var folder = 'work', selected = { work: 'm8', files: null };
   var attachBack = document.getElementById('attach-back'), attachTitle = document.getElementById('attach-back-title');
   var fromMail = null;
   function setBack(id) {
@@ -1409,7 +1481,7 @@ var CONTACT_CONFIG = {
   });
 
   inbox.classList.add('inbox-ready');
-  open('m1');
+  open('m8');
   roving('files');
 })();
 </script>
@@ -1490,7 +1562,7 @@ var CONTACT_CONFIG = {
     // Keyboard users can tab to the strip to pause it; it starts again when focus moves on.
     strip.tabIndex = 0;
     strip.setAttribute('role', 'marquee');
-    strip.setAttribute('aria-label', 'inbox, organised · calendar, in check · customers, looked after · details, not dropped');
+    strip.setAttribute('aria-label', 'inbox, organised · calendar, in check · customers, looked after · details, not dropped · bugs, reproduced');
   }
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(build); else build();
 })();
