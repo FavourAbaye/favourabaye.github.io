@@ -2,6 +2,9 @@
 *
 !.gitignore
 !index.html
+!videos.html
+!styles.css
+!main.js
 !og-image.png
 !images/
 !images/**
